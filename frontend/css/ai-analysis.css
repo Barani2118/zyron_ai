@@ -1,0 +1,9 @@
+.ai-bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-bottom: 18px; border-color: var(--gold-25); }
+.ai-bar .muted { display: flex; gap: 6px; align-items: flex-start; font-size: .88rem; margin-top: 4px; max-width: 70ch; }
+.ai-bar .muted .icon { color: var(--gold); margin-top: 3px; }
+.ai-list { display: grid; gap: 18px; }
+.ai-card { display: grid; gap: 10px; border-left: 4px solid var(--sev); }
+.ai-card header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ai-card h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; }
+.fix-head { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+.fix-head h4 { color: var(--gold); }

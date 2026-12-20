@@ -1,0 +1,17 @@
+# Settings that control the scan workers. They are read from .env (environment variables); this file explains them.
+scan_workers: 2            # SCAN_WORKERS      how many scans run at the same time
+timeouts_seconds:
+  bandit: 300              # per batch of 60 files
+  semgrep: 600
+  gitleaks: 300
+  trivy: 600
+  zap: 900
+  git_clone: 240
+limits:
+  max_upload_mb: 20        # MAX_UPLOAD_MB
+  max_repo_mb: 200         # MAX_REPO_MB
+  max_website_requests: 60 # fixed in backend/scanners/website/web_checker.py (MAX_REQUESTS)
+  max_python_files: 500    # fixed in backend/scanners/source_code/bandit_scanner.py
+safety:
+  allow_local_folders: true   # ALLOW_LOCAL_FOLDERS (turn off on a server)
+  allow_test_run: false       # ALLOW_TEST_RUN      (runs the project's code: keep off unless you trust it)

@@ -1,0 +1,37 @@
+rules:
+  - id: zyron-flask-debug-true
+    pattern: $APP.run(..., debug=True, ...)
+    message: The Flask app runs with debug=True. This must be off on a real server.
+    severity: ERROR
+    languages: [python]
+
+  - id: zyron-subprocess-shell-true
+    pattern: subprocess.$FUNC(..., shell=True, ...)
+    message: A command is run through a shell (shell=True). User input here would allow command injection.
+    severity: ERROR
+    languages: [python]
+
+  - id: zyron-os-system-concat
+    patterns:
+      - pattern-either:
+          - pattern: os.system($A + $B)
+          - pattern: os.popen($A + $B)
+    message: A shell command is built by joining text. User input here would allow command injection.
+    severity: ERROR
+    languages: [python]
+
+  - id: zyron-sql-string-concat
+    patterns:
+      - pattern-either:
+          - pattern: $DB.execute($A + $B, ...)
+          - pattern: $DB.execute(f"...{$X}...", ...)
+          - pattern: $DB.execute($A % $B, ...)
+    message: An SQL query is built from text. User input here would allow SQL injection. Use a parameterised query.
+    severity: ERROR
+    languages: [python]
+
+  - id: zyron-eval-use
+    pattern: eval(...)
+    message: eval() runs text as code. If a user controls the text, they control your program.
+    severity: WARNING
+    languages: [python]

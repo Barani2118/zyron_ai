@@ -1,0 +1,6 @@
+{"results": [
+  {"check_id": "scanner-config.semgrep.zyron-sql-string-concat", "path": "/work/app.py", "start": {"line": 40},
+   "extra": {"severity": "ERROR", "message": "An SQL query is built from text."}},
+  {"check_id": "zyron-eval-use", "path": "/work/util.py", "start": {"line": 5},
+   "extra": {"severity": "WARNING", "message": "eval() runs text as code."}}
+]}

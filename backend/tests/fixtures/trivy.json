@@ -1,0 +1,10 @@
+{"Results": [
+  {"Target": "requirements.txt", "Vulnerabilities": [
+    {"VulnerabilityID": "CVE-2018-18074", "PkgName": "requests", "InstalledVersion": "2.19.1",
+     "FixedVersion": "2.20.0", "Severity": "HIGH", "Title": "requests leaks Authorization header on redirect"}]},
+  {"Target": "Dockerfile", "Misconfigurations": [
+    {"ID": "DS002", "Title": "Image user should not be root", "Severity": "HIGH",
+     "Message": "Last USER command should not be root.", "Resolution": "Add a USER line.",
+     "CauseMetadata": {"StartLine": 7}}]},
+  {"Target": "config.py", "Secrets": [{"RuleID": "generic-api-key", "Title": "API key", "StartLine": 9}]}
+]}

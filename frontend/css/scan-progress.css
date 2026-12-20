@@ -1,0 +1,22 @@
+.progress-page { display: grid; grid-template-columns: 1fr 260px; gap: 22px; }
+.progress-page > section:last-child { grid-column: 1 / -1; }
+.progress-hero { position: relative; overflow: hidden; min-height: 260px; display: flex; align-items: center; border-color: var(--gold-25); }
+.progress-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.progress-copy { position: relative; z-index: 1; display: grid; gap: 10px; max-width: 60%; }
+.title-row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.title-row h1 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); word-break: break-all; }
+.stage { font-size: 1.15rem; color: var(--gold); min-height: 1.6em; }
+.progress-result { display: grid; gap: 14px; justify-items: start; margin-top: 8px; }
+.done-line, .fail-line { display: flex; gap: 10px; align-items: center; font-size: 1.05rem; }
+.done-line { color: var(--good); } .fail-line { color: #ff9a9a; }
+.ring-card { display: grid; place-items: center; position: relative; }
+.ring { width: 190px; height: 190px; }
+.ring-track { fill: none; stroke: var(--white-08); stroke-width: 10; }
+.ring-fill { fill: none; stroke: var(--gold); stroke-width: 10; stroke-linecap: round; transition: stroke-dasharray .9s var(--ease); filter: drop-shadow(0 0 10px var(--gold-glow)); }
+.ring-center { position: absolute; display: grid; place-items: center; text-align: center; }
+.ring-center strong { font-family: var(--font-display); font-weight: 400; font-size: 2.6rem; line-height: 1; }
+.timeline { position: relative; display: grid; gap: 4px; max-height: 320px; overflow-y: auto; padding-left: 22px; }
+.timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--gold), var(--white-08)); }
+.timeline li { position: relative; display: flex; gap: 14px; padding: 7px 0; animation: slide-in .5s var(--ease) both; }
+.timeline li::before { content: ""; position: absolute; left: -21px; top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--black); border: 2px solid var(--gold); box-shadow: 0 0 10px var(--gold-glow); }
+.timeline time { color: var(--white-40); font-family: var(--font-mono); font-size: .8rem; padding-top: 2px; }

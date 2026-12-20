@@ -1,0 +1,2 @@
+-- No seed data is needed. Open the app and press Register to create your first user.
+-- (Passwords are stored as salted hashes, so a user cannot be created with plain SQL.)

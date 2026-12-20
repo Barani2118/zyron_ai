@@ -1,0 +1,6 @@
+{"results": [
+  {"test_id": "B608", "test_name": "hardcoded_sql_expressions", "issue_severity": "MEDIUM",
+   "filename": "/work/app.py", "line_number": 40, "issue_text": "Possible SQL injection vector through string-based query construction."},
+  {"test_id": "B201", "test_name": "flask_debug_true", "issue_severity": "HIGH",
+   "filename": "/work/app.py", "line_number": 70, "issue_text": "A Flask app appears to be run with debug=True."}
+]}

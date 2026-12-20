@@ -1,0 +1,5 @@
+{"site": [{"@name": "http://localhost:5000", "alerts": [
+  {"name": "Anti-clickjacking Header", "riskcode": "2", "desc": "<p>No X-Frame-Options.</p>", "solution": "<p>Add it.</p>",
+   "instances": [{"uri": "http://localhost:5000/"}]},
+  {"name": "Information Disclosure", "riskcode": "0", "desc": "<p>Info.</p>", "solution": "", "instances": []}
+]}]}

@@ -1,0 +1,42 @@
+/* Palette from the brand card: Midnight Black, Pure White, Vibrant Golden Yellow. Everything else is a tint of these. */
+:root {
+  --black: #08090B;
+  --black-2: #0d0f13;
+  --black-3: #14171d;
+  --black-4: #1c2029;
+  --white: #F5F3EF;
+  --white-80: rgba(245, 243, 239, .80);
+  --white-60: rgba(245, 243, 239, .60);
+  --white-40: rgba(245, 243, 239, .40);
+  --white-12: rgba(245, 243, 239, .12);
+  --white-08: rgba(245, 243, 239, .08);
+  --white-04: rgba(245, 243, 239, .04);
+  --gold: #FFC900;
+  --gold-light: #ffe066;
+  --gold-12: rgba(255, 201, 0, .12);
+  --gold-25: rgba(255, 201, 0, .25);
+  --gold-glow: rgba(255, 201, 0, .45);
+
+  --critical: #ff4d4d;
+  --high: #ff8a3d;
+  --medium: #FFC900;
+  --low: #6fb8ff;
+  --info: #9aa0aa;
+  --good: #5be3a1;
+
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: Consolas, "SFMono-Regular", Menlo, "Courier New", monospace;
+
+  --radius: 20px;
+  --radius-sm: 12px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --shadow: 0 18px 50px rgba(0, 0, 0, .45);
+  --sidebar: 252px;
+}
+
+.sev-critical { --sev: var(--critical); }
+.sev-high { --sev: var(--high); }
+.sev-medium { --sev: var(--medium); }
+.sev-low { --sev: var(--low); }
+.sev-info { --sev: var(--info); }

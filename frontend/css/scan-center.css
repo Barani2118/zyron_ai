@@ -1,0 +1,8 @@
+.kind-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
+.kind { display: grid; gap: 8px; text-align: left; padding: 24px; border-radius: var(--radius); background: linear-gradient(160deg, rgba(28, 32, 41, .72), rgba(14, 16, 21, .72)); border: 1px solid var(--white-08); color: var(--white); position: relative; }
+.kind strong { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; }
+.kind .muted { font-size: .88rem; }
+.kind-icon { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; background: var(--gold-12); color: var(--gold); transform: translateZ(34px); transition: background .3s, color .3s; }
+.kind.selected { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 24px 60px rgba(255, 201, 0, .14); }
+.kind.selected .kind-icon { background: var(--gold); color: var(--black); box-shadow: 0 0 30px var(--gold-glow); }
+.scan-form .form { max-width: 720px; }

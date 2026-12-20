@@ -1,0 +1,2 @@
+[{"Description": "AWS Access Key", "RuleID": "aws-access-token", "File": "/work/config.py", "StartLine": 3,
+  "Secret": "REDACTED", "Match": "REDACTED"}]

@@ -1,0 +1,14 @@
+.review-summary { display: flex; align-items: center; gap: 30px; flex-wrap: wrap; padding: 18px 24px; }
+.rs { display: grid; text-align: center; min-width: 70px; }
+.rs strong { font-family: var(--font-display); font-weight: 400; font-size: 2.2rem; line-height: 1; }
+.rs.approved strong { color: var(--good); } .rs.rejected strong { color: #ff8f8f; } .rs.pending strong { color: var(--gold); }
+.review-summary .btn { margin-left: auto; }
+.review-list { display: grid; gap: 18px; }
+.review-card { display: grid; gap: 12px; border-left: 4px solid var(--sev); transition: opacity .3s; }
+.review-card.decision-rejected { opacity: .6; }
+.review-card.decision-approved { border-color: rgba(91, 227, 161, .35); border-left-color: var(--good); }
+.review-card header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.review-card h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; margin-right: auto; }
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.compare h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--white-60); }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }

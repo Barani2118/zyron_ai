@@ -1,0 +1,19 @@
+.cmp-row { display: grid; grid-template-columns: 130px 1fr 40px; gap: 14px; align-items: center; margin: 12px 0; }
+.cmp-bar { height: 14px; border-radius: 999px; background: var(--white-08); overflow: hidden; }
+.cmp-bar i { display: block; height: 100%; width: 0; border-radius: inherit; transition: width 1.3s var(--ease); }
+.cmp-bar i.before { background: linear-gradient(90deg, var(--high), var(--critical)); }
+.cmp-bar i.after { background: linear-gradient(90deg, var(--gold), var(--gold-light)); box-shadow: 0 0 16px var(--gold-glow); }
+.cmp-stats { display: flex; gap: 40px; margin-top: 20px; flex-wrap: wrap; }
+.cmp-stats div { display: grid; }
+.cmp-stats strong { font-family: var(--font-display); font-weight: 400; font-size: 2.2rem; line-height: 1; color: var(--gold); }
+.notes-list { padding: 8px 16px; }
+.note-item { display: flex; gap: 14px; align-items: flex-start; padding: 16px 8px; border-bottom: 1px solid var(--white-04); }
+.note-item.unread { background: linear-gradient(90deg, var(--gold-12), transparent); border-radius: 14px; }
+.note-icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: var(--gold-12); color: var(--gold); flex: none; }
+.note-item.error .note-icon { background: rgba(255, 77, 77, .14); color: #ff8f8f; }
+.note-item a { text-decoration: none; font-weight: 500; } .note-item a:hover { color: var(--gold); }
+.tools { display: grid; gap: 4px; }
+.tools li { display: flex; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--white-04); }
+.tool-dot { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; flex: none; }
+.tool-dot.ok { background: rgba(91, 227, 161, .16); color: var(--good); }
+.tool-dot.off { background: var(--white-08); color: var(--white-40); }

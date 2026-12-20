@@ -1,0 +1,29 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets: NEVER commit these
+.env
+
+# Local data created when the app runs (the folders are kept with .gitkeep)
+storage/*
+!storage/*/
+storage/*/*
+!storage/*/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+backend/tests/fixtures/vulnerable_demo_app/demo.db
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
